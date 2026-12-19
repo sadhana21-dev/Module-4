@@ -11,8 +11,11 @@ To write a Python program that merges **two dictionaries** and combines their ke
 
 ## 🧾 Program
 
-Add code here
+<img width="622" height="496" alt="image" src="https://github.com/user-attachments/assets/05c6269b-624f-45cc-861f-e7d4c44d2982" />
 
-## Output
+
+## Output <img width="575" height="162" alt="image" src="https://github.com/user-attachments/assets/bc3c90f1-c1af-45dc-b3a8-e38c6bdb3eb7" />
+
 
 ## Result
+Thus, the Python program to merge two dictionaries using the ** unpacking operator inside a merge() function was successfully written and executed.
